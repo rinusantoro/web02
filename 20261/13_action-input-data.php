@@ -11,7 +11,7 @@ if (empty($_POST['id_mahasiswa'])||empty($_POST['nama'])||empty($_POST['alamat']
 ?> 
 <script language="JavaScript"> 
 alert('Data Harap Dilengkapi!'); 
-document.location='download-script-form-input-data.php'; 
+document.location='13_download-script-form-input-data.php'; 
 </script> 
 <?php 
 }
@@ -24,7 +24,7 @@ if ($cek > 0) {
 ?> 
 <script language="JavaScript"> 
 alert('NIM sudah dipakai!, silahkan ganti NIM yang lain'); 
-document.location='download-script-form-input-data.php'; 
+document.location='13_download-script-form-input-data.php'; 
 </script> 
 <?php 
 }
@@ -36,7 +36,7 @@ if ($query_input) {
 ?> 
 <script language="JavaScript"> 
 alert('Input Data Mahasiswa Berhasil'); 
-document.location='download-script-form-input-data.php'; 
+document.location='13_download-script-form-input-data.php'; 
 </script>
 <?php 
 } 
