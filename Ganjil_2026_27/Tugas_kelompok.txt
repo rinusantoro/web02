@@ -1,0 +1,51 @@
+Kelompok 1: -> Mengembangkan Sistem Informasi Manajemen Sekolah Menggunakan Laravel 12
+1 ADITYA RAHMAN PURWANTO
+2 AFRIAN PAMUNGKAS
+3 AGUS INDRA UDAYANA
+4 AHMAD RAFLY
+5  ANISA AS ALUKA BILLAH
+
+Kelompok 2: -> Membangun Point of Sales Menggunakan Laravel 12
+6 ANNISA ZAHRA ZAHIRA
+7 AROJASA HAREFA
+8 BINTANG PUTRA PRATAMA
+9 DIO ARIA MAHESA
+10 DIVA AULIA FITRI QUR`ANI
+
+Kelompok 3:-> Membuat Sistem Manajemen UMKM Menggunakan Laravel 12H5P
+16 DZIKRI KAMIL
+17 FADEL RIPAI
+18 FARHAT
+19 FATHIR FAIRUZ ZAHRAN
+20 HABIB ABDUL GHANI
+
+Kelompok 4:->Mengembangkan Sistem Informasi Medis Poliklinik Menggunakan Laravel 12
+21 HALOMOAN SIMATUPANG
+22 IBNU AJI SENTANA
+23 ISHAQ GIBRAN AL FAJRI
+24 JEVI KERWINTO NAHAK
+25 JONATHAN DICKY SAPUTRA
+
+Kelompok 5:-> Mengembangkan Sistem HRIS Menggunakan Laravel 12H5P
+26 KHAIRUL IMAM
+27 KHOIRUL INSANUL HAMDI
+28 MARJI
+29 MUHAMAD ABDUL RAFI
+30 MUHAMAD BAISYA AGUSTI
+
+Kelompok 6:-> Mengembangkan Aplikasi Restoran berbasis QR dengan Laravel 12 + Copilot AIH5P
+31 MUHAMMAD HAIKAL ARDHANA
+32 MUHAMMAD IHSANUL HADI
+33 MUHAMMAD RAFIE SYAHDAN
+34 NAUFAL RAFIF
+35 REHAN GUSTIAWAN
+
+Kelompok 7:-> Mengembangkan Aplikasi Sistem Informasi Resource Sharing Sekolah Luar Biasa (SLB) Berbasis Web
+31 SANIA YETRA
+32 SITI NUR HALIMAH
+33 SUSANA FAMILIA ULU
+34 TIAS ANGGARA PUTRA
+35 YUMA ARYA SUTAANJALI
+
+Tugasnya:
+mengikuti bootcamp fullstack web developer di https://training.aratechnology.id/
