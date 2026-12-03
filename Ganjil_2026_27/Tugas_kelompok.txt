@@ -1,3 +1,5 @@
+Tugas Kelompok Kelas 07TPLM005
+
 Kelompok 1: -> Mengembangkan Sistem Informasi Manajemen Sekolah Menggunakan Laravel 12
 1 ADITYA RAHMAN PURWANTO
 2 AFRIAN PAMUNGKAS
