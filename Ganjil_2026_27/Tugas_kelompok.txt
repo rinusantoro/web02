@@ -5,7 +5,7 @@ Kelompok 1: -> Mengembangkan Sistem Informasi Manajemen Sekolah Menggunakan Lara
 2 AFRIAN PAMUNGKAS
 3 AGUS INDRA UDAYANA
 4 AHMAD RAFLY
-5  ANISA AS ALUKA BILLAH
+5 ANISA AS ALUKA BILLAH
 
 Kelompok 2: -> Membangun Point of Sales Menggunakan Laravel 12
 6 ANNISA ZAHRA ZAHIRA
@@ -14,7 +14,7 @@ Kelompok 2: -> Membangun Point of Sales Menggunakan Laravel 12
 9 DIO ARIA MAHESA
 10 DIVA AULIA FITRI QUR`ANI
 
-Kelompok 3:-> Membuat Sistem Manajemen UMKM Menggunakan Laravel 12H5P
+Kelompok 3:-> Membuat Sistem Manajemen UMKM Menggunakan Laravel 12
 16 DZIKRI KAMIL
 17 FADEL RIPAI
 18 FARHAT
@@ -28,14 +28,14 @@ Kelompok 4:->Mengembangkan Sistem Informasi Medis Poliklinik Menggunakan Laravel
 24 JEVI KERWINTO NAHAK
 25 JONATHAN DICKY SAPUTRA
 
-Kelompok 5:-> Mengembangkan Sistem HRIS Menggunakan Laravel 12H5P
+Kelompok 5:-> Mengembangkan Sistem HRIS Menggunakan Laravel 12
 26 KHAIRUL IMAM
 27 KHOIRUL INSANUL HAMDI
 28 MARJI
 29 MUHAMAD ABDUL RAFI
 30 MUHAMAD BAISYA AGUSTI
 
-Kelompok 6:-> Mengembangkan Aplikasi Restoran berbasis QR dengan Laravel 12 + Copilot AIH5P
+Kelompok 6:-> Mengembangkan Aplikasi Restoran berbasis QR dengan Laravel 12 + Copilot AI
 31 MUHAMMAD HAIKAL ARDHANA
 32 MUHAMMAD IHSANUL HADI
 33 MUHAMMAD RAFIE SYAHDAN
