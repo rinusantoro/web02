@@ -1,0 +1,53 @@
+Tugas Kelompok Kelas 07TPLM003
+
+Kelompok 1: -> Mengembangkan Sistem Informasi Manajemen Sekolah Menggunakan Laravel 12
+1 AHMAD DIRAN
+2 AIRLANGGA SETYABRATA
+3 ALANA VARIAN
+4 ALVIN ANDRIANTO
+5 APLONIA LAU
+
+Kelompok 2: -> Membangun Point of Sales Menggunakan Laravel 12
+6 ARIF RAHMAN HAKIM
+7 DANENDRA WITJAKSONO
+8 DARREN HOIR PUTRA
+9 DENI SETIAWAN
+10 DIKY HENDRAWAN
+
+Kelompok 3:-> Membuat Sistem Manajemen UMKM Menggunakan Laravel 12
+16 FADILAH
+17 FAISAL AFRIANSYAH
+18 FARHAN FAUZI NURSANI
+19 FARIS IHSAN
+20 FATHUROHMAN
+
+Kelompok 4:->Mengembangkan Sistem Informasi Medis Poliklinik Menggunakan Laravel 12
+21 FERY HUSNIL
+22 HANIF PRASETYO
+23 HARUN
+24 IRVAN
+25 JUBEL
+
+Kelompok 5:-> Mengembangkan Sistem HRIS Menggunakan Laravel 12
+26 KAILA
+27 M. DAFFA
+28 MARTA
+29 MUHAMMAD TEGUH
+30 MUHAMMAD IDHAM
+
+Kelompok 6:-> Mengembangkan Aplikasi Restoran berbasis QR dengan Laravel 12 + Copilot AI
+31 M. JAGAD
+32 M. RIZKY
+33 NAJWA
+34 OKIDDA
+35 OKTAVIANUS
+
+Kelompok 7:-> Mengembangkan Aplikasi Sistem Informasi Resource Sharing Sekolah Luar Biasa (SLB) Berbasis Web
+31 PRAYOGA
+32 RAYHAN
+33 SALLU
+34 TAQDIR
+35 WIDILAWATI
+
+Tugasnya:
+mengikuti bootcamp fullstack web developer di https://training.aratechnology.id/
